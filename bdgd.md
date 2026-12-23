@@ -69,3 +69,4 @@ Standardized codes linked to domain tables in the ANEEL Data Dictionary (DDA) of
 ## 5. How the Information Relates
 
 Entities also relate to each other through shared installations, which can be analyzed by checking the distributor code (`COD_ID`), for example.
+
